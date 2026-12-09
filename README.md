@@ -68,7 +68,7 @@ Configured inbound rules to allow the required network traffic.
 
 SSH access was restricted to the required source addresses, while HTTP was enabled to allow users to access the website.
 
-![Security Group](screenshots/security-InboundRuleChange.png)
+![Security Group](screenshots/InboundRuleChange.png)
 
 ## Step 3: Connect to EC2
 
