@@ -55,6 +55,8 @@ The goal was to understand how cloud servers work, configure network access, ins
 5. Configured the instance and launched it.
 6. Copied the Public IPv4 address.
 
+![EC2 Instance](screenshots/CreatingInstance.png)
+
 ## Step 2: Configure Security Group
 
 Configured inbound rules to allow the required network traffic.
@@ -65,6 +67,8 @@ Configured inbound rules to allow the required network traffic.
 | HTTP | TCP | 80 | 0.0.0.0/0 |
 
 SSH access was restricted to the required source addresses, while HTTP was enabled to allow users to access the website.
+
+![Security Group](screenshots/security-InboundRuleChange.png)
 
 ## Step 3: Connect to EC2
 
@@ -101,6 +105,8 @@ Checked Apache status:
 ```bash
 sudo systemctl status apache2
 ```
+
+![Apache Status](screenshots/ApacheStatus.png)
 
 ## Step 5: Create Hello World Website
 
@@ -145,6 +151,10 @@ Opened the website using the EC2 Public IPv4 address:
 ```text
 http://13.217.163.127 (This is copied from AWS Instance Console)
 ```
+
+## Final Deployment Screenshot
+
+![Hello World Website](screenshots/Result.png)
 
 ## Project Outcome
 
